@@ -1,1 +1,1 @@
-Welcome to the Go-Bobber-Go wiki!
+[Welcome!](https://github.com/programming-artist-py/Go-Bobber-Go/wiki/Welcome)
